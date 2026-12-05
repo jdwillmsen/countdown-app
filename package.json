@@ -12,14 +12,14 @@
     "workbox-window": "7.4.1"
   },
   "devDependencies": {
-    "@nx/cypress": "24.1.0",
-    "@nx/eslint": "24.1.0",
-    "@nx/eslint-plugin": "24.1.0",
-    "@nx/js": "24.1.0",
-    "@nx/react": "24.1.0",
-    "@nx/vite": "24.1.0",
-    "@nx/vitest": "24.1.0",
-    "@nx/workspace": "24.1.0",
+    "@nx/cypress": "24.1.1",
+    "@nx/eslint": "24.1.1",
+    "@nx/eslint-plugin": "24.1.1",
+    "@nx/js": "24.1.1",
+    "@nx/react": "24.1.1",
+    "@nx/vite": "24.1.1",
+    "@nx/vitest": "24.1.1",
+    "@nx/workspace": "24.1.1",
     "@semantic-release/release-notes-generator": "14.1.1",
     "@swc-node/register": "1.12.1",
     "@swc/cli": "~0.8.0",
@@ -34,7 +34,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
     "conventional-changelog-conventionalcommits": "9.3.1",
-    "cypress": "16.4.0",
+    "cypress": "16.5.0",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-cypress": "7.2.0",
@@ -43,7 +43,7 @@
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
     "jsdom": "~31.0.0",
-    "nx": "24.1.0",
+    "nx": "24.1.1",
     "prettier": "^3.9.8",
     "sass": "^1.55.0",
     "semantic-release": "26.0.1",
@@ -53,5 +53,5 @@
     "vite-plugin-pwa": "~2.0.0",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
