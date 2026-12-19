@@ -20,7 +20,7 @@
     "@nx/vite": "24.1.1",
     "@nx/vitest": "24.1.1",
     "@nx/workspace": "24.1.1",
-    "@semantic-release/release-notes-generator": "14.1.1",
+    "@semantic-release/release-notes-generator": "15.0.1",
     "@swc-node/register": "1.12.1",
     "@swc/cli": "~0.8.0",
     "@swc/core": "~1.16.0",
