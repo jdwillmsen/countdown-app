@@ -5411,8 +5411,8 @@ packages:
     resolution: {integrity: sha512-0OJWD12D7XX3KUg1DYkMaTTjSTo2k/mhIYI3HlBlceXSMcJhW/1qO735fPKS5prcyjvn57Ub151vvASYXpQrEw==}
     engines: {node: '>=18'}
 
-  systeminformation@5.33.43:
-    resolution: {integrity: sha512-y0GF70kKW2bU7ORw1sgGTE0mD2te6LWntx98UWCgqwo/B5SqkLgUBg8o47KAe6Kr9KlVP2iHci6WSEzdmShPHQ==}
+  systeminformation@5.33.44:
+    resolution: {integrity: sha512-Yy3EuYXaWFza3MlJMNKEMqBc+bRfutw0md+oEx6NMDKPRvubxDunhTCg4HZyoyD67ctMwxdVLQAF+l1pY6k5vQ==}
     engines: {node: '>=10.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
@@ -9008,7 +9008,7 @@ snapshots:
       proxy-from-env: 1.0.0
       request-progress: 3.0.0
       supports-color: 8.1.1
-      systeminformation: 5.33.43
+      systeminformation: 5.33.44
       tmp: 0.2.7
       tree-kill: 1.2.2
       untildify: 4.0.0
@@ -11547,7 +11547,7 @@ snapshots:
 
   system-architecture@1.0.0: {}
 
-  systeminformation@5.33.43: {}
+  systeminformation@5.33.44: {}
 
   tagged-tag@1.0.0: {}
 
