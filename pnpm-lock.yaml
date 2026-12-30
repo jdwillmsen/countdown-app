@@ -3249,8 +3249,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  detect-port@2.1.0:
-    resolution: {integrity: sha512-epZuWb/6Q62L+nDHJc/hQAqf8pylsqgk3BpZXVBx1CDnr3nkrVNn73Uu1rXcFzkNcc+hkP3whuOg7JZYaQB65Q==}
+  detect-port@2.1.1:
+    resolution: {integrity: sha512-HHxfXFjpa9IgMh8UXp7RNycboIdBsJZsiyPtk/DUqPXytBYrwMRfipk9YvSzFUEn4GKz8DJN28KRP/CvbADkgw==}
     engines: {node: '>= 16.0.0'}
     hasBin: true
 
@@ -3896,8 +3896,8 @@ packages:
     resolution: {integrity: sha512-y5jx4isTOKEC5Hu1lswc+IxytGlqDmwF1qJtk9qIS8l1KVxuHO5g522UfmErt1H2pMcH/xq+KiFQUB8aVWIABA==}
     engines: {node: '>=10.19.0'}
 
-  https-proxy-agent@9.1.1:
-    resolution: {integrity: sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==}
+  https-proxy-agent@9.1.2:
+    resolution: {integrity: sha512-cYk565KB7W670JX2z21B5gMFQv7I01Rhv5yY6RcZSY6Zbv/D0mLkFKuB2meQw0yDfZdQyQLPZWRhgstUmhICPw==}
     engines: {node: '>= 20'}
 
   human-signals@1.1.1:
@@ -7320,7 +7320,7 @@ snapshots:
       babel-plugin-transform-typescript-metadata: 0.3.2(@babel/core@7.29.21(supports-color@8.1.1))(@babel/traverse@7.29.20(supports-color@8.1.1))
       chalk: 4.1.2
       columnify: 1.6.0
-      detect-port: 2.1.0
+      detect-port: 2.1.1
       ignore: 7.0.18
       js-tokens: 4.0.0
       jsonc-parser: 3.3.1
@@ -7452,7 +7452,7 @@ snapshots:
     dependencies:
       '@nx/devkit': 24.2.1(nx@24.2.1(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@6.0.3))
       '@nx/js': 24.2.1(@babel/traverse@7.29.20(supports-color@8.1.1))(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/cli@0.8.2(@swc/core@1.16.32(@swc/helpers@0.5.24))(chokidar@5.0.0)(supports-color@8.1.1))(@swc/core@1.16.32(@swc/helpers@0.5.24))(nx@24.2.1(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3))(@swc/core@1.16.32(@swc/helpers@0.5.24))(typescript@6.0.3))(supports-color@8.1.1)(typescript@6.0.3)
-      detect-port: 2.1.0
+      detect-port: 2.1.1
       http-server: 14.1.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       picocolors: 1.1.1
       tslib: 2.9.1
@@ -7919,7 +7919,7 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
       dir-glob: 3.0.1
       http-proxy-agent: 9.1.1(supports-color@8.1.1)
-      https-proxy-agent: 9.1.1(supports-color@8.1.1)
+      https-proxy-agent: 9.1.2(supports-color@8.1.1)
       issue-parser: 7.0.2
       lodash-es: 4.18.1
       mime: 4.1.2
@@ -9267,7 +9267,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  detect-port@2.1.0:
+  detect-port@2.1.1:
     dependencies:
       address: 2.0.3
 
@@ -10086,7 +10086,7 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  https-proxy-agent@9.1.1(supports-color@8.1.1):
+  https-proxy-agent@9.1.2(supports-color@8.1.1):
     dependencies:
       agent-base: 9.0.1
       debug: 4.4.3(supports-color@8.1.1)
