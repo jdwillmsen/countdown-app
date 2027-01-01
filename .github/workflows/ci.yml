@@ -33,12 +33,22 @@ jobs:
       # The pnpm cache above holds packages, not the Cypress binary: cypress's
       # install script downloads that separately into ~/.cache/Cypress, and
       # skips the download when the matching version is already there. Keyed on
-      # the lockfile so a Cypress bump can never be served a stale binary.
-      - uses: actions/cache@v6
+      # the Cypress version alone, so other dependency changes reuse it.
+      - id: cypress-version
+        run: echo "version=$(node -p 'require("./package.json").devDependencies.cypress')" >> "$GITHUB_OUTPUT"
+      - id: cypress-cache
+        uses: actions/cache/restore@v6
         with:
           path: ~/.cache/Cypress
-          key: cypress-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          key: cypress-${{ runner.os }}-${{ steps.cypress-version.outputs.version }}
       - run: pnpm install --frozen-lockfile
+      # Saved only from main: a cache saved by a pull request is readable by
+      # that pull request alone, so each one would store its own copy.
+      - if: github.ref == 'refs/heads/main' && steps.cypress-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: ~/.cache/Cypress
+          key: ${{ steps.cypress-cache.outputs.cache-primary-key }}
 
       - uses: nrwl/nx-set-shas@v5
 
