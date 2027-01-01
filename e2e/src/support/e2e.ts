@@ -13,9 +13,6 @@
 // https://on.cypress.io/configuration
 // ***********************************************************
 
-// Import commands.ts using ES2015 syntax:
-import './commands';
-
 // A property on the page's global rather than a WeakSet of windows: the AUT
 // iframe's contentWindow keeps its identity across navigations, but its
 // globals are fresh for every page.
