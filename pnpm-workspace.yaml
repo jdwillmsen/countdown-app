@@ -24,3 +24,7 @@ overrides:
   # Scoped to the advisory's own range: older minimatch majors still need
   # brace-expansion 1.x and 2.x, which a bare entry would force onto 5.x.
   'brace-expansion@>=4.0.0 <5.0.12': '>=5.0.12'
+  # nx and @nx/devkit require one exact minimatch, @swc/cli stays on major 9 and
+  # workbox-build on glob 11, so no parent update reaches the patched releases.
+  'minimatch@>=7.0.0 <11.0.25': '>=11.0.25 <12'
+  'glob@>=9.2.0 <15.0.14': '>=15.0.14 <16'
