@@ -3,6 +3,7 @@ import { MemoryRouter } from 'react-router';
 import { afterEach, beforeEach, vi } from 'vitest';
 import App from '../app';
 import type { CountdownEvent } from '../../events/event';
+import { themes } from '../../themes/themes';
 
 const make = (
   slug: string,
@@ -84,6 +85,27 @@ describe('pages', () => {
     ).toBeTruthy();
     expect(within(cards[0]).getByText('Happening now')).toBeTruthy();
     expect(within(cards[1]).getByText('Past')).toBeTruthy();
+  });
+
+  it('archive thumbnails show the event photo, or the theme backdrop without one', () => {
+    vi.setSystemTime(Date.parse('2025-09-01T00:00:00Z'));
+    render(
+      <MemoryRouter initialEntries={['/events']}>
+        <App events={[older, { ...newer, background: '/photo.webp' }]} />
+      </MemoryRouter>,
+    );
+    const [withPhoto, withoutPhoto] = screen
+      .getAllByRole('listitem')
+      .map(
+        (card) =>
+          (within(card).getByRole('link').firstElementChild as HTMLElement)
+            .style.backgroundImage,
+      );
+    expect(withPhoto).toBe('url("/photo.webp")');
+    // jsdom rewrites the gradient's colors, so compare in its own notation.
+    const backdrop = document.createElement('div');
+    backdrop.style.backgroundImage = themes.camp.backdrop;
+    expect(withoutPhoto).toBe(backdrop.style.backgroundImage);
   });
 
   it('detail page for a past event says it has wrapped up', () => {
